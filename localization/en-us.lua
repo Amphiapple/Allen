@@ -290,7 +290,7 @@ return {
             },
 
             ch_c_permanent_death = {
-                "{C:attention}Destroy{} and {C:red}ban{} all {C:attention}Joker{} at end of round"
+                "{C:attention}Destroy{} and {C:red}ban{} all {C:attention}Jokers{} at end of round"
             },
 
             ch_c_root_sum_square_1 = {
