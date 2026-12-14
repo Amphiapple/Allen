@@ -1,22 +1,11 @@
 Additions:
 
-- New gold stake rework
 
-- Jolly Joker's challenge
-- Madness' challenge
-- Seltzer's challenge
-- Glass Joker's challenge
-- The Trio's challenge
-- Invisible Joker's challenge
 
 Changes:
 
-- Even Steven's challenge starting Justice tarot is negative
-- Ride The Bus' challenge bans Hologram
-- Superposition's challenge Gold Stake > Black Stake
+
 
 Fixes:
 
-- Trading Card's challenge correctly is on Purple Stake
-- Credit Card's challenge correctly states Gold Stake
-- Ancient Joker's challenge states the joker's challenge
+
