@@ -1,6 +1,7 @@
 Additions:
 
-
+- Droll Joker's challenge
+- Egg's challenge
 
 Changes:
 

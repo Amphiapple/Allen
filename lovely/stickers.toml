@@ -1,0 +1,27 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 1
+
+# Add other stickers to challenge jokers
+[[patches]]
+[patches.pattern]
+target = 'game.lua'
+pattern = "if v.eternal then _joker:set_eternal(true) end"
+position = 'after'
+payload = '''
+if v.perishable then _joker:set_perishable(true) end
+if v.rental then _joker:set_rental(true) end
+'''
+match_indent = true
+
+[[patches]]
+[patches.pattern]
+target = 'functions/UI_definitions.lua'
+pattern = "if v.eternal then card:set_eternal(true) end"
+position = 'after'
+payload = '''
+if v.perishable then card:set_perishable(true) end
+if v.rental then card:set_rental(true) end
+'''
+match_indent = true

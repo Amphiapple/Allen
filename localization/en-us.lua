@@ -97,6 +97,9 @@ return {
             ch_c_jolly = {
                 "{C:attention}Jolly Joker's{} challenge"
             },
+            ch_c_droll = {
+                "{C:attention}Droll Joker's{} challenge"
+            },
             ch_c_half = {
                 "{C:attention}Half Joker's{} challenge"
             },
@@ -117,6 +120,9 @@ return {
             },
             ch_c_ride_the_bus = {
                 "{C:attention}Ride The Bus'{} challenge"
+            },
+            ch_c_egg = {
+                "{C:attention}Egg's{} challenge"
             },
             ch_c_ice_cream = {
                 "{C:attention}Ice Cream's{} challenge"
@@ -216,6 +222,9 @@ return {
             ch_c_yellow_deck = {
                 "Challenge is played on {C:money}Yellow Deck{}"
             },
+            ch_c_checkered_deck = {
+                "Challenge is played on {C:spades}C{C:hearts}h{C:spades}e{C:hearts}c{C:spades}k{C:hearts}e{C:spades}r{C:hearts}e{C:spades}d{} Deck{}"
+            },
             ch_c_abandoned_deck = {
                 "Challenge is played on {C:attention}Abandoned Deck{}"
             },
@@ -246,6 +255,10 @@ return {
             --special challenge rules
             ch_c_pairkiller = {
                 "Lose run if a {C:attention}High Card{} or {C:attention}Pair{} is played"
+            },
+
+            ch_c_clogged_toilet = {
+                "Lose run if all played cards have the same suit"
             },
 
             ch_c_the_snap_1 = {
