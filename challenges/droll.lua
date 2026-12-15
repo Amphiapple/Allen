@@ -26,8 +26,8 @@ SMODS.Challenge { --Droll Joker
     calculate = function(self, context)
         if context.before then
             local flush = true
-            for k, v in ipairs(context.full_hand) do
-                if SMODS.has_no_suit(v) or (k > 1 and not SMODS.has_any_suit(v) and not SMODS.has_any_suit(context.full_hand[k-1]) and v.base.suit ~= context.full_hand[k-1].base.suit) then
+            for k, v in ipairs(context.scoring_hand) do
+                if SMODS.has_no_suit(v) or (k > 1 and not SMODS.has_any_suit(v) and not SMODS.has_any_suit(context.scoring_hand[k-1]) and v.base.suit ~= context.scoring_hand[k-1].base.suit) then
                     flush = false
                     break
                 end

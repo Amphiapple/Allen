@@ -258,7 +258,7 @@ return {
             },
 
             ch_c_clogged_toilet = {
-                "Lose run if all played cards have the same suit"
+                "Lose run if all scoring cards have the same suit"
             },
 
             ch_c_the_snap_1 = {
