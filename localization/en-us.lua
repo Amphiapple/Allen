@@ -268,6 +268,13 @@ return {
                 "{C:red}-1{} booster slot available in the shop"
             },
 
+            ch_c_restricted_access_1 = {
+                "{C:red}-1{} playing card selection limit"
+            },
+            ch_c_restricted_access_2 = {
+                "{C:red}-1{} card limit for consumables"
+            },
+
             ch_c_buy_now_pay_later_1 = {
                 "All {C:attention}Jokers{} are free, but become"
             },

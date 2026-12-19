@@ -1,0 +1,19 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = -2
+
+# -1 select limit for consumables
+[[patches]]
+[patches.pattern]
+target = 'card.lua'
+pattern = "self.ability.consumeable.mod_num = math.min(5, self.ability.consumeable.max_highlighted)"
+position = 'before'
+payload = '''
+if G.GAME.modifiers.four_fingers and not self.ability.four_fingered then
+    self.ability.max_highlighted = self.ability.max_highlighted - 1
+    self.ability.consumeable.max_highlighted = self.ability.consumeable.max_highlighted - 1
+    self.ability.four_fingered = true
+end
+'''
+match_indent = true

@@ -44,7 +44,7 @@ local files = {
             --'crafty',
             'half',
             --'stencil',
-            --'four_fingers',
+            'four_fingers',
             --'mime',
             'credit_card',
             --'ceremonial',
