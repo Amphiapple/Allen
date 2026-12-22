@@ -172,7 +172,7 @@ local files = {
             --'astronomer',
             --'burnt',
             --'bootstraps',
-            --'caino',
+            'caino',
             --'triboulet',
             --'yorick',
             --'chicot',

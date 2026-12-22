@@ -208,6 +208,9 @@ return {
             ch_c_drivers_license = {
                 "{C:attention}Driver's License's{} challenge"
             },
+            ch_c_caino = {
+                "{C:attention}Canio's{} challenge"
+            },
             ch_c_chicot = {
                 "{C:attention}Chicot's{} challenge"
             },
@@ -468,6 +471,13 @@ return {
             },
             ch_c_traffic_jam_4 = {
                 "{C:red}0~1{} or {C:red}6+{C:attention} Enhanced cards{}: {X:mult,C:white}X0.5{} Mult"
+            },
+
+            ch_c_face_destroyer_1 = {
+                "{X:mult,C:white}X1{} Mult per scoring {C:attention}face card{}"
+            },
+            ch_c_face_destroyer_2 = {
+                "Destroy first scoring {C:attention}face card{}"
             },
 
             ch_c_domain_expansion_1 = {
