@@ -1,12 +1,10 @@
 Additions:
 
 - Droll Joker's challenge
+- Four Fingers' challenge
 - Egg's challenge
+- Canio's challenge
 
 Changes:
 
-
-
 Fixes:
-
-

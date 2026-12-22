@@ -103,6 +103,9 @@ return {
             ch_c_half = {
                 "{C:attention}Half Joker's{} challenge"
             },
+            ch_c_four_fingers = {
+                "{C:attention}Four Fingers'{} challenge"
+            },
             ch_c_credit_card = {
                 "{C:attention}Credit Card's{} challenge"
             },
